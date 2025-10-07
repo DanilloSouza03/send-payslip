@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "holerite-automation"
+version = "0.1.0"
+description = "Automação para separação de holerites em PDF e envio por e-mail."
+authors = ["Danillo <danillodesouza03@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+openpyxl = "^3.1.2"
+pypdf = "^4.2.0"
+python-dotenv = "^1.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
